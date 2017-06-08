@@ -1,1 +1,3 @@
-Isaac's content for the login page
+To login, begin by entering your name in the specified field (If no name is entered, you will not be allowed to proceed to the annotation page after selecting a feature and batch). From here, you will select a "Feature" from the drop down menu. Next, select a "Batch" you wish to annotate. This is done by selecting the year, then the month, and finally the batch of images you would like to begin annotating. 
+        
+If you wish to add a new batch of images, click on the "Add Batch" button at the bottom of the screen. Furthermore, if you would like to go directly to the "Export" page, click on the "Export" button at the bottom of the screen. 
