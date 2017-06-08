@@ -5,8 +5,10 @@ This screen is the key interface between users and the CellSwiper service. It al
 ## Future
 
 * Progress bar to allow better navigation
-* Multiple forms of "annotation"
-* More than "good" or "bad" binary selection
+* Multiple forms of annotation
+  * Binary selection
+     * Mitotic
+     * Segmentation
   * Comments
   * Confidence
   * _drawing on image??_
