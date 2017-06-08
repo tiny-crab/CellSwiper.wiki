@@ -1,3 +1,5 @@
-Welcome to the CellSwiper wiki!
+The Allen Institute aims to design and create artificial intelligences which serve as predictive models for cellular research. To aid in this process, they have reached out to our team to design a tool to let researchers easily annotate images used for training these tools. Our team consists of Matt Bowden, Zak Crabtree, Isaac Gutierrez, and Evan Wiederspan.
 
-This space houses our documentation. There are four major sections of our service, and we have pages for each section. Please see the sidebar on your right for further information. 
+Our team has met with the product owners at the Institute and created a preliminary analysis for the system based on their input. The software system is currently named CellSwiper The system will allow for researchers to quickly and easily access and annotate their training data from a multitude of devices.
+
+Feel free to browse the other pages to see brief descriptions of the functionality of CellSwiper, as well as future plans for this service.
